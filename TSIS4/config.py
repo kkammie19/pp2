@@ -1,0 +1,57 @@
+
+# Window settings
+WIDTH = 600
+HEIGHT = 400
+CELL_SIZE = 10
+WINDOW_TITLE = "Snake Game"
+
+# Game settings
+INITIAL_SPEED = 8
+SPEED_INCREASE = 2
+FOODS_TO_NEXT_LEVEL = 3
+
+# Colors (RGB)
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+GREEN = (50, 200, 50)
+RED = (200, 20, 50)
+BLUE = (30, 144, 255)
+PURPLE = (255, 0, 255)
+DARK_RED = (100, 0, 0)
+GRAY = (150, 150, 150)
+YELLOW = (255, 215, 0)
+
+# Database settings
+DB_NAME = "snake_game"
+DB_USER = "postgres"
+DB_PASSWORD = "1234567890"
+DB_HOST = "localhost"
+DB_PORT = "5432"
+
+# Power-up settings (milliseconds)
+POWERUP_DURATION = 5000
+POWERUP_SPAWN_DURATION = 8000
+
+# Food settings (milliseconds)
+FOOD_DURATION = 5000
+
+# Obstacle settings
+OBSTACLE_START_LEVEL = 3
+OBSTACLE_COUNT = 5
+
+#Poison Food
+POISON_CHANCE = 20
+POISON_COLOR = (0, 0, 0)
+
+#Bonus
+POWERUP_DURATION = 5000
+POWERUP_SPAWN_DURATION = 8000
+
+POWERUP_CHANCE = 15
+
+SPEED_BOOST = 2
+SLOW_MOTION = 3
+
+SPEED_BOOST_COLOR = (255, 165, 0)
+SLOW_MOTION_COLOR = (0, 191, 255)
+SHIELD_COLOR = (255, 215, 0)
